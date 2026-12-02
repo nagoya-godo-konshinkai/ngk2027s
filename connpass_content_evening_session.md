@@ -125,7 +125,7 @@ NGKの始まりは十数年前、小さなコミュニティ同士が「せっ�
 ## SILVERスポンサー
 <table>
 <tr>
-<td align="center" style="padding: 12px;"><img width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/sponsor/ospn.png"/><br/><a href="https://ospn.jp/">OSPN(Open Source People Network)</a></td>
+<td align="center" style="padding: 12px;"><img width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/sponsor/ospn.png"/><br/><a href="https://ospn.jp/">OSPN<br/>(Open Source People Network)</a></td>
 <td align="center" style="padding: 12px;"><img width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/><a href="https://kddi-agile.com/">KDDIアジャイル開発センター</a></td>
 <td align="center" style="padding: 12px;"><img width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/>準備中</td>
 </tr>
@@ -156,12 +156,15 @@ NGKの始まりは十数年前、小さなコミュニティ同士が「せっ�
 <td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/nagoyaagile.png"/><br/><a href="https://nagoyaagile.connpass.com/">名古屋アジャイル勉強会</a></td>
 </tr>
 <tr>
-<!--
-<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/><a href="https://kinto-technologies.connpass.com/event/408346/">製造業でも生成AI活用したい！名古屋LLM MeetUp</a></td>
--->
+<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/><a href="https://kinto-technologies.connpass.com/event/408346/">製造業でも生成AI活用したい！<br/>名古屋LLM MeetUp</a></td>
 <td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/jawsug-nagoya.png"/><br/><a href="https://jawsug-nagoya.connpass.com/">JAWS-UG 名古屋</a></td>
 <td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/coderdojo.png"/><br/><a href="https://coderdojo.jp">CoderDojo</a></td>
-<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/>準備中</td>
+<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/><a href="https://jbuginfo.backlog.com/">JBUG名古屋</a></td>
+</tr>
+<tr>
+<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/chunog.png"/><br/><a href="https://chunog.connpass.com/">Chubu Network Operators' Group</a></td>
+<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/scrum_fest_nagoya.png"/><br/><a href="https://www.scrumowari.org/">スクラムフェス名古屋</a></td>
+<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/nagoyavim.png"/><br/><a href="https://nagoyavim.connpass.com/">Nagoya.vim</a></td>
 <td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/>準備中</td>
 </tr>
 </table>
