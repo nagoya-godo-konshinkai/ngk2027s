@@ -1,5 +1,5 @@
 # 🍻 夜の部申し込みはこちら！ → [NGK2027S 夜の部 懇親会](https://ngk.connpass.com/event/408359/) 🍻
-# 📢LT発表募集中！下記説明をご確認の上、Googleフォームからお申し込みください📢
+# 📢コミュニティ・LT発表募集期限を延長しました！下記Googleフォームからお申し込みください📢
 # ⚠️LT発表を希望される方も connpass 「オフライン参加枠」 にお申し込みください⚠️
 
 # 📋 目次
@@ -68,6 +68,8 @@ AIに聞けば大抵のことは分かりますが、「あのコミュニティ
 
 ## 募集状況
 
+コミュニティ参加と一般LTの申し込み締め切りを延長しました！
+
 <table>
 <tr>
 <th align="center" style="padding: 12px;"><br/>募集内容</th>
@@ -77,12 +79,12 @@ AIに聞けば大抵のことは分かりますが、「あのコミュニティ
 <tr>
 <td align="center" style="padding: 12px;"><br/>一般LT発表</td>
 <td align="center" style="padding: 12px;"><br/>募集中</td>
-<td align="center" style="padding: 12px;"><br/>2026/11/30（月） 22:00</td>
+<td align="center" style="padding: 12px;"><br/><del>2026/11/30（月） 22:00</del><br/>2026/12/14（月） 22:00</td>
 </tr>
 <tr>
 <td align="center" style="padding: 12px;"><br/>コミュニティ参加</td>
 <td align="center" style="padding: 12px;"><br/>募集中</td>
-<td align="center" style="padding: 12px;"><br/>2026/11/30（月） 22:00</td>
+<td align="center" style="padding: 12px;"><br/><del>2026/11/30（月） 22:00</del><br/>2026/12/14（月） 22:00</td>
 </tr>
 <tr>
 <td align="center" style="padding: 12px;"><br/>企業スポンサー/会場提供</td>
@@ -133,7 +135,7 @@ NGKはIT系コミュニティ合同のイベントですが、LTの内容は必�
 
 ### 申し込み期限
 
-**2026/11/30（月）22:00**
+<del>2026/11/30（月）22:00</del> **2026/12/14（月）22:00**
 
 申し込み多数の場合は先着順に採択しますので、申込み期限前でもお断りする可能性があります。ご了承ください。
 
@@ -162,7 +164,7 @@ NGK2027Sにはコミュニティ活動を宣伝できる場として「コミュ
 詳細は[コミュニティ参加募集要綱](https://nagoya-godo-konshinkai.github.io/ngk2027s/community_prospectus.html)をご覧ください。
 
 ### 申し込み期限
-**2026/11/30（月）22:00**
+<del>2026/11/30（月）22:00</del> **2026/12/14（月）22:00**
 
 ## パトロン
 NGK2027Sでは支援していただけるパトロンを募集しています。
@@ -188,7 +190,7 @@ NGK2027Sのポスター（B3）とチラシ（A4）を、2026年10月中旬〜�
 
 発表順とタイムテーブルは締め切り後に掲載予定です。
 
-一般LTは2026/11/30（月）22:00まで募集中！
+一般LTは<del>2026/11/30（月）22:00</del> 2026/12/14（月）22:00まで募集中！
 
 🔰: NGK初登壇
 
@@ -258,13 +260,11 @@ NGK2027Sのポスター（B3）とチラシ（A4）を、2026年10月中旬〜�
 <td align="center" style="padding: 12px;"><br/></td>
 <td align="center" style="padding: 12px;"><br/>大須演芸場で地域Ruby会議を開催する</td>
 </tr>
-<!--
 <tr>
 <td align="center" style="padding: 12px;"><br/>稲垣勇士朗🔰</td>
-<td align="center" style="padding: 12px;"><br/>製造業でも生成AI活用したい！名古屋LLM MeetUp</td>
+<td align="center" style="padding: 12px;"><br/>製造業でも生成AI活用したい！<br/>名古屋LLM MeetUp</td>
 <td align="center" style="padding: 12px;"><br/>製造業以外の参加者もたくさん！楽しい名古屋LLM！</td>
 </tr>
--->
 <tr>
 <td align="center" style="padding: 12px;"><br/>竜宮 やな🔰</td>
 <td align="center" style="padding: 12px;"><br/>名古屋アジャイル勉強会</td>
@@ -284,6 +284,36 @@ NGK2027Sのポスター（B3）とチラシ（A4）を、2026年10月中旬〜�
 <td align="center" style="padding: 12px;"><br/>Katz Ueno</td>
 <td align="center" style="padding: 12px;"><br/>CoderDojo Owari</td>
 <td align="center" style="padding: 12px;"><br/>インドの世界大会に行ってきた話</td>
+</tr>
+<tr>
+<td align="center" style="padding: 12px;"><br/>石井悠汰🔰</td>
+<td align="center" style="padding: 12px;"><br/></td>
+<td align="center" style="padding: 12px;"><br/>人間もAIも信用してません(仮)</td>
+</tr>
+<tr>
+<td align="center" style="padding: 12px;"><br/>浸透いうな</td>
+<td align="center" style="padding: 12px;"><br/>Chubu Network Operators' Group</td>
+<td align="center" style="padding: 12px;"><br/>ChuNOG 9 Meeting へのお誘い</td>
+</tr>
+<tr>
+<td align="center" style="padding: 12px;"><br/>2bo</td>
+<td align="center" style="padding: 12px;"><br/></td>
+<td align="center" style="padding: 12px;"><br/>私生活をAIで豊かにしたい話</td>
+</tr>
+<tr>
+<td align="center" style="padding: 12px;"><br/>かとうひろし</td>
+<td align="center" style="padding: 12px;"><br/>スクラムフェス名古屋</td>
+<td align="center" style="padding: 12px;"><br/>スクラムフェス名古屋・スクラムフェス三河・三河PBLの紹介</td>
+</tr>
+<tr>
+<td align="center" style="padding: 12px;"><br/>2bo</td>
+<td align="center" style="padding: 12px;"><br/></td>
+<td align="center" style="padding: 12px;"><br/>tAIwan旅行</td>
+</tr>
+<tr>
+<td align="center" style="padding: 12px;"><br/>KJR020🔰</td>
+<td align="center" style="padding: 12px;"><br/></td>
+<td align="center" style="padding: 12px;"><br/>子育てしながらゲーム開発している話</td>
 </tr>
 </table>
 
@@ -312,7 +342,7 @@ NGK2027Sのポスター（B3）とチラシ（A4）を、2026年10月中旬〜�
 ## SILVERスポンサー
 <table>
 <tr>
-<td align="center" style="padding: 12px;"><img width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/sponsor/ospn.png"/><br/><a href="https://ospn.jp/">OSPN(Open Source People Network)</a></td>
+<td align="center" style="padding: 12px;"><img width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/sponsor/ospn.png"/><br/><a href="https://ospn.jp/">OSPN<br/>(Open Source People Network)</a></td>
 <td align="center" style="padding: 12px;"><img width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/>準備中</td>
 <td align="center" style="padding: 12px;"><img width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/>準備中</td>
 </tr>
@@ -343,12 +373,15 @@ NGK2027Sのポスター（B3）とチラシ（A4）を、2026年10月中旬〜�
 <td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/nagoyaagile.png"/><br/><a href="https://nagoyaagile.connpass.com/">名古屋アジャイル勉強会</a></td>
 </tr>
 <tr>
-<!--
-<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/><a href="https://kinto-technologies.connpass.com/event/408346/">製造業でも生成AI活用したい！名古屋LLM MeetUp</a></td>
--->
+<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/><a href="https://kinto-technologies.connpass.com/event/408346/">製造業でも生成AI活用したい！<br/>名古屋LLM MeetUp</a></td>
 <td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/jawsug-nagoya.png"/><br/><a href="https://jawsug-nagoya.connpass.com/">JAWS-UG 名古屋</a></td>
 <td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/coderdojo.png"/><br/><a href="https://coderdojo.jp">CoderDojo</a></td>
-<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/>準備中</td>
+<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/><a href="https://jbuginfo.backlog.com/">JBUG名古屋</a></td>
+</tr>
+<tr>
+<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/chunog.png"/><br/><a href="https://chunog.connpass.com/">Chubu Network Operators' Group</a></td>
+<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/scrum_fest_nagoya.png"/><br/><a href="https://www.scrumowari.org/">スクラムフェス名古屋</a></td>
+<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/nagoyavim.png"/><br/><a href="https://nagoyavim.connpass.com/">Nagoya.vim</a></td>
 <td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/>準備中</td>
 </tr>
 </table>

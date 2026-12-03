@@ -132,7 +132,7 @@ h3 { font-size: 1.1rem; margin: 2rem 0 .5rem; }
 /* 表 */
 table { border-collapse: collapse; width: 100%; }
 th, td { border-bottom: 1px solid #E2E2E2; padding: .8rem .4rem; text-align: left; vertical-align: top; }
-th { white-space: nowrap; width: 11rem; }
+th { white-space: nowrap; width: 11rem; text-align: center; }
 /* 発表者名は長さがまちまちなので、折り返しを許して幅を広めに取る */
 .lt th { white-space: normal; width: 14rem; }
 /* 見出しの行は幅を内容任せにし、発表者名の行と見分けが付くよう小さく薄くする */
@@ -247,7 +247,7 @@ footer h2 { color: #fff; border-color: #555; font-size: 1.1rem; }
 <section>
   <div class="wrap">
     <h2>LT一覧（申し込み順）</h2>
-    <p>発表順とタイムテーブルは締め切り後に掲載予定です。一般LTは2026年11月30日（月）22:00まで募集中！</p>
+    <p>発表順とタイムテーブルは締め切り後に掲載予定です。一般LTは<del>2026年11月30日（月）22:00</del> 2026年12月14日（月）22:00まで募集中！</p>
     <p>🔰: NGK初登壇</p>
     <table class="lt">
       <thead>
@@ -265,11 +265,17 @@ footer h2 { color: #fff; border-color: #555; font-size: 1.1rem; }
       <tr><th>goma</th><td>俺の勉強会</td><td>花盛りの俺たちへ</td></tr>
       <tr><th>果糖</th><td>鯱.py</td><td>鯱.pyはいいぞ　ver.2027</td></tr>
       <tr><th>dominion525/マツモトサトシ</th><td></td><td>大須演芸場で地域Ruby会議を開催する</td></tr>
-      <!-- <tr><th>稲垣勇士朗🔰</th><td>製造業でも生成AI活用したい！名古屋LLM MeetUp</td><td>製造業以外の参加者もたくさん！楽しい名古屋LLM！</td></tr> -->
+      <tr><th>稲垣勇士朗🔰</th><td>製造業でも生成AI活用したい！<br>名古屋LLM MeetUp</td><td>製造業以外の参加者もたくさん！楽しい名古屋LLM！</td></tr>
       <tr><th>竜宮 やな🔰</th><td>名古屋アジャイル勉強会</td><td>名古屋アジャイル勉強会</td></tr>
       <tr><th>古林 信吾</th><td>JAWS-UG 名古屋</td><td>JAWS-UG名古屋 2026活動報告</td></tr>
       <tr><th>高橋かずひと</th><td></td><td>趣味で作った六角形の2次元コード</td></tr>
       <tr><th>Katz Ueno</th><td>CoderDojo Owari</td><td>インドの世界大会に行ってきた話</td></tr>
+      <tr><th>石井悠汰🔰</th><td></td><td>人間もAIも信用してません(仮)</td></tr>
+      <tr><th>浸透いうな</th><td>Chubu Network Operators' Group</td><td>ChuNOG 9 Meeting へのお誘い</td></tr>
+      <tr><th>2bo</th><td></td><td>私生活をAIで豊かにしたい話</td></tr>
+      <tr><th>かとうひろし</th><td>スクラムフェス名古屋</td><td>スクラムフェス名古屋・スクラムフェス三河・三河PBLの紹介</td></tr>
+      <tr><th>2bo</th><td></td><td>tAIwan旅行</td></tr>
+      <tr><th>KJR020🔰</th><td></td><td>子育てしながらゲーム開発している話</td></tr>
     </table>
   </div>
 </section>
@@ -315,7 +321,7 @@ footer h2 { color: #fff; border-color: #555; font-size: 1.1rem; }
     <div class="tiles silver">
       <figure>
         <a href="https://ospn.jp/"><img src="img/sponsor/ospn.png" alt="OSPN(Open Source People Network)"></a>
-        <figcaption>OSPN(Open Source People Network)</figcaption>
+        <figcaption>OSPN<br>(Open Source People Network)</figcaption>
       </figure>
       <figure><img src="img/other/empty.png" alt="準備中"></figure>
       <figure><img src="img/other/empty.png" alt="準備中"></figure>
@@ -378,12 +384,10 @@ footer h2 { color: #fff; border-color: #555; font-size: 1.1rem; }
         <a href="https://nagoyaagile.connpass.com/"><img src="img/community/nagoyaagile.png" alt="名古屋アジャイル勉強会"></a>
         <figcaption>名古屋アジャイル勉強会</figcaption>
       </figure>
-<!--
       <figure>
         <a href="https://kinto-technologies.connpass.com/event/408346/"><img src="img/other/empty.png" alt="製造業でも生成AI活用したい！名古屋LLM MeetUp"></a>
-        <figcaption>製造業でも生成AI活用したい！名古屋LLM MeetUp</figcaption>
+        <figcaption>製造業でも生成AI活用したい！<br>名古屋LLM MeetUp</figcaption>
       </figure>
--->
       <figure>
         <a href="https://jawsug-nagoya.connpass.com/"><img src="img/community/jawsug-nagoya.png" alt="JAWS-UG 名古屋"></a>
         <figcaption>JAWS-UG 名古屋</figcaption>
@@ -391,6 +395,22 @@ footer h2 { color: #fff; border-color: #555; font-size: 1.1rem; }
       <figure>
         <a href="https://coderdojo.jp"><img src="img/community/coderdojo.png" alt="CoderDojo"></a>
         <figcaption>CoderDojo</figcaption>
+      </figure>
+      <figure>
+        <a href="https://jbuginfo.backlog.com/"><img src="img/other/empty.png" alt="JBUG名古屋"></a>
+        <figcaption>JBUG名古屋</figcaption>
+      </figure>
+      <figure>
+        <a href="https://chunog.connpass.com/"><img src="img/community/chunog.png" alt="Chubu Network Operators' Group"></a>
+        <figcaption>Chubu Network Operators' Group</figcaption>
+      </figure>
+      <figure>
+        <a href="https://www.scrumowari.org/"><img src="img/community/scrum_fest_nagoya.png" alt="スクラムフェス名古屋"></a>
+        <figcaption>スクラムフェス名古屋</figcaption>
+      </figure>
+      <figure>
+        <a href="https://nagoyavim.connpass.com/"><img src="img/community/nagoyavim.png" alt="Nagoya.vim"></a>
+        <figcaption>Nagoya.vim</figcaption>
       </figure>
       <figure><img src="img/other/empty.png" alt="準備中"></figure>
     </div>
@@ -400,9 +420,10 @@ footer h2 { color: #fff; border-color: #555; font-size: 1.1rem; }
 <section>
   <div class="wrap">
     <h2>募集中</h2>
+    <p>コミュニティ参加と一般LTの申し込み締め切りを延長しました！</p>
     <table>
-      <tr><th>一般LT発表</th><td>2026/11/30（月）22:00まで<br><a href="https://docs.google.com/forms/d/e/1FAIpQLSc26h0vimSSZ03bjhZ6qKZIs9mCPxPgPXDAibM5pM83Rh2Sbw/viewform?usp=pp_url&amp;entry.871443715=%E4%B8%80%E8%88%ACLT&amp;entry.249605699=%E3%81%AA%E3%81%97&amp;entry.1391641721=%E3%81%AA%E3%81%97&amp;entry.1991551372=%E3%81%AA%E3%81%97">申し込みフォーム</a>／<a href="lt_regulation.html">LTレギュレーション</a></td></tr>
-      <tr><th>コミュニティ参加</th><td>2026/11/30（月）22:00まで<br><a href="community_prospectus.html">コミュニティ参加募集要項</a></td></tr>
+      <tr><th>一般LT発表</th><td><del>2026/11/30（月）22:00</del><br>2026/12/14（月）22:00まで<br><a href="https://docs.google.com/forms/d/e/1FAIpQLSc26h0vimSSZ03bjhZ6qKZIs9mCPxPgPXDAibM5pM83Rh2Sbw/viewform?usp=pp_url&amp;entry.871443715=%E4%B8%80%E8%88%ACLT&amp;entry.249605699=%E3%81%AA%E3%81%97&amp;entry.1391641721=%E3%81%AA%E3%81%97&amp;entry.1991551372=%E3%81%AA%E3%81%97">申し込みフォーム</a>／<a href="lt_regulation.html">LTレギュレーション</a></td></tr>
+      <tr><th>コミュニティ参加</th><td><del>2026/11/30（月）22:00</del><br>2026/12/14（月）22:00まで<br><a href="community_prospectus.html">コミュニティ参加募集要項</a></td></tr>
       <tr><th>企業スポンサー</th><td>先着順。申し込み多数の場合は早期に終了します<br><a href="sponsors_prospectus.html">企業スポンサー募集要項</a></td></tr>
       <tr><th>パトロン</th><td>先着順。申し込み多数の場合は早期に終了します<br><a href="patron_prospectus.html">パトロン募集要項</a></td></tr>
       <tr><th>ポスター・チラシの掲示／配布</th><td>随時受付<br><a href="https://docs.google.com/forms/d/e/1FAIpQLSfjZPn9kfpd5b8X4hSgcO8n1cNbSlgM3uaY2Osn-aGS6-WSJg/viewform?usp=header">申し込みフォーム</a></td></tr>
