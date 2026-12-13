@@ -65,6 +65,8 @@ a { color: var(--ink); }
 /* 共通セクション */
 section { padding: 3.5rem 0; }
 section:nth-of-type(even) { background: #FFFDEB; }
+/* ロゴが並ぶ節は地を白にする。多くのロゴは白地が画素に焼き込まれていて、クリーム地だと白い四角が出る */
+section.logos { background: var(--paper); }
 h2 {
   font-weight: 700;
   font-size: 1.5rem;
@@ -153,7 +155,9 @@ th { white-space: nowrap; width: 11rem; text-align: center; }
 .tiles.gold { --tile: 290px; }
 .tiles.silver { --tile: 240px; }
 .tiles.patron { --tile: 195px; }
-.tiles img { border: 1px solid #E2E2E2; border-radius: 8px; }
+/* 枠を描くと、白地が画素に焼き込まれたロゴだけ額縁が二重に見えるので描かない */
+/* 正方形の箱に contain で収める。比率は変えずに、横長のロゴが来ても行ごとの団体名の高さがそろう */
+.tiles img { width: 100%; aspect-ratio: 1; object-fit: contain; }
 .tiles figcaption { margin-top: .4rem; }
 
 /* 実績 */
@@ -247,7 +251,7 @@ footer h2 { color: #fff; border-color: #555; font-size: 1.1rem; }
 <section>
   <div class="wrap">
     <h2>LT一覧（申し込み順）</h2>
-    <p>発表順とタイムテーブルは締め切り後に掲載予定です。一般LTは<del>2026年11月30日（月）22:00</del> 2026年12月14日（月）22:00まで募集中！</p>
+    <p>発表順とタイムテーブルは締め切り後に掲載予定です。一般LTは<del>2026年11月30日（月）22:00</del> <del>2026年12月14日（月）22:00</del> 応募多数のため締め切りました。</p>
     <p>🔰: NGK初登壇</p>
     <table class="lt">
       <thead>
@@ -276,11 +280,15 @@ footer h2 { color: #fff; border-color: #555; font-size: 1.1rem; }
       <tr><th>かとうひろし</th><td>スクラムフェス名古屋</td><td>スクラムフェス名古屋・スクラムフェス三河・三河PBLの紹介</td></tr>
       <tr><th>2bo</th><td></td><td>tAIwan旅行</td></tr>
       <tr><th>KJR020🔰</th><td></td><td>子育てしながらゲーム開発している話</td></tr>
+      <tr><th>西口昌利🔰</th><td>piyopiyo.ex</td><td>piyopiyo.ex</td></tr>
+      <tr><th>とくしげ🔰</th><td></td><td>返さなくていい、と言われた話</td></tr>
+      <tr><th>iida_3</th><td>生成原論</td><td>AIにゲームマスターを任せて、みんなでTRPGを遊ぼう！</td></tr>
+      <tr><th>中山 龍🔰</th><td>プロダクトマネジメントNagoya</td><td>プロダクトマネジメントNagoya、はじめます</td></tr>
     </table>
   </div>
 </section>
 
-<section>
+<section class="logos">
   <div class="wrap">
     <h2>スポンサー</h2>
     <h3>会場提供スポンサー</h3>
@@ -309,7 +317,7 @@ footer h2 { color: #fff; border-color: #555; font-size: 1.1rem; }
         <figcaption>クラスメソッド株式会社</figcaption>
       </figure>
       <figure>
-        <a href="https://www.iij.ad.jp/"><img src="img/other/empty.png" alt="株式会社インターネットイニシアティブ"></a>
+        <a href="https://www.iij.ad.jp/"><img src="img/sponsor/iig.png" alt="株式会社インターネットイニシアティブ"></a>
         <figcaption>株式会社インターネットイニシアティブ</figcaption>
       </figure>
       <figure>
@@ -323,7 +331,10 @@ footer h2 { color: #fff; border-color: #555; font-size: 1.1rem; }
         <a href="https://ospn.jp/"><img src="img/sponsor/ospn.png" alt="OSPN(Open Source People Network)"></a>
         <figcaption>OSPN<br>(Open Source People Network)</figcaption>
       </figure>
-      <figure><img src="img/other/empty.png" alt="準備中"></figure>
+      <figure>
+        <a href="https://kddi-agile.com/"><img src="img/sponsor/kddi_agile_development_center.png" alt="KDDIアジャイル開発センター株式会社"></a>
+        <figcaption>KDDIアジャイル開発センター株式会社</figcaption>
+      </figure>
       <figure><img src="img/other/empty.png" alt="準備中"></figure>
     </div>
     <h3>パトロン</h3>
@@ -344,11 +355,15 @@ footer h2 { color: #fff; border-color: #555; font-size: 1.1rem; }
         <a href="https://connpass.com/user/Dominion525/"><img src="img/patron/dominion525.png" alt="Dominion525"></a>
         <figcaption>Dominion525</figcaption>
       </figure>
+      <figure>
+        <a href="https://delanagoya.dev/"><img src="img/patron/delanagoya.png" alt="デラなごや.dev"></a>
+        <figcaption>デラなごや.dev</figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<section>
+<section class="logos">
   <div class="wrap">
     <h2>参加コミュニティ</h2>
     <div class="tiles">
@@ -385,7 +400,7 @@ footer h2 { color: #fff; border-color: #555; font-size: 1.1rem; }
         <figcaption>名古屋アジャイル勉強会</figcaption>
       </figure>
       <figure>
-        <a href="https://kinto-technologies.connpass.com/event/408346/"><img src="img/other/empty.png" alt="製造業でも生成AI活用したい！名古屋LLM MeetUp"></a>
+        <a href="https://kinto-technologies.connpass.com/event/408346/"><img src="img/community/nagoya_llm_meetup.png" alt="製造業でも生成AI活用したい！名古屋LLM MeetUp"></a>
         <figcaption>製造業でも生成AI活用したい！<br>名古屋LLM MeetUp</figcaption>
       </figure>
       <figure>
@@ -397,7 +412,7 @@ footer h2 { color: #fff; border-color: #555; font-size: 1.1rem; }
         <figcaption>CoderDojo</figcaption>
       </figure>
       <figure>
-        <a href="https://jbuginfo.backlog.com/"><img src="img/other/empty.png" alt="JBUG名古屋"></a>
+        <a href="https://jbuginfo.backlog.com/"><img src="img/community/jbug_nagoya.png" alt="JBUG名古屋"></a>
         <figcaption>JBUG名古屋</figcaption>
       </figure>
       <figure>
@@ -412,6 +427,16 @@ footer h2 { color: #fff; border-color: #555; font-size: 1.1rem; }
         <a href="https://nagoyavim.connpass.com/"><img src="img/community/nagoyavim.png" alt="Nagoya.vim"></a>
         <figcaption>Nagoya.vim</figcaption>
       </figure>
+      <figure>
+        <a href="https://75az.connpass.com/"><img src="img/other/empty.png" alt="なごあず（JAZUG 名古屋支部）"></a>
+        <figcaption>なごあず（JAZUG 名古屋支部）</figcaption>
+      </figure>
+      <figure>
+        <a href="https://product-management-nagoya.connpass.com/"><img src="img/other/empty.png" alt="プロダクトマネジメントNagoya"></a>
+        <figcaption>プロダクトマネジメントNagoya</figcaption>
+      </figure>
+      <figure><img src="img/other/empty.png" alt="準備中"></figure>
+      <figure><img src="img/other/empty.png" alt="準備中"></figure>
       <figure><img src="img/other/empty.png" alt="準備中"></figure>
     </div>
   </div>
@@ -420,9 +445,9 @@ footer h2 { color: #fff; border-color: #555; font-size: 1.1rem; }
 <section>
   <div class="wrap">
     <h2>募集中</h2>
-    <p>コミュニティ参加と一般LTの申し込み締め切りを延長しました！</p>
+    <p>コミュニティ参加の申し込み締め切りを延長しました！</p>
     <table>
-      <tr><th>一般LT発表</th><td><del>2026/11/30（月）22:00</del><br>2026/12/14（月）22:00まで<br><a href="https://docs.google.com/forms/d/e/1FAIpQLSc26h0vimSSZ03bjhZ6qKZIs9mCPxPgPXDAibM5pM83Rh2Sbw/viewform?usp=pp_url&amp;entry.871443715=%E4%B8%80%E8%88%ACLT&amp;entry.249605699=%E3%81%AA%E3%81%97&amp;entry.1391641721=%E3%81%AA%E3%81%97&amp;entry.1991551372=%E3%81%AA%E3%81%97">申し込みフォーム</a>／<a href="lt_regulation.html">LTレギュレーション</a></td></tr>
+      <tr><th>一般LT発表</th><td><del>2026/11/30（月）22:00</del><br><del>2026/12/14（月）22:00まで</del><br>応募多数のため締め切りました<br><a href="https://docs.google.com/forms/d/e/1FAIpQLSc26h0vimSSZ03bjhZ6qKZIs9mCPxPgPXDAibM5pM83Rh2Sbw/viewform?usp=pp_url&amp;entry.871443715=%E4%B8%80%E8%88%ACLT&amp;entry.249605699=%E3%81%AA%E3%81%97&amp;entry.1391641721=%E3%81%AA%E3%81%97&amp;entry.1991551372=%E3%81%AA%E3%81%97">申し込みフォーム</a>／<a href="lt_regulation.html">LTレギュレーション</a></td></tr>
       <tr><th>コミュニティ参加</th><td><del>2026/11/30（月）22:00</del><br>2026/12/14（月）22:00まで<br><a href="community_prospectus.html">コミュニティ参加募集要項</a></td></tr>
       <tr><th>企業スポンサー</th><td>先着順。申し込み多数の場合は早期に終了します<br><a href="sponsors_prospectus.html">企業スポンサー募集要項</a></td></tr>
       <tr><th>パトロン</th><td>先着順。申し込み多数の場合は早期に終了します<br><a href="patron_prospectus.html">パトロン募集要項</a></td></tr>

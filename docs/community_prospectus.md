@@ -7,7 +7,7 @@ NGK2027Sでは「東海地方に縁のあるIT系コミュニティの発展を�
 
 * イベントサイト（connpass）にコミュニティの名前やロゴを掲載して宣伝できる！
 * イベント休憩時間にスライド配信（※1）できる！
-* コミュニティLTとして（コミュニティの宣伝を含めた）LT（※2）ができる！
+* <del>コミュニティLTとして（コミュニティの宣伝を含めた）LT（※2）ができる！</del> **枠いっぱいのため締め切りました**
 
 ※1: スライド配信は必須ではありません。スライドは1コミュニティにつき1枚までです。
 
@@ -27,10 +27,12 @@ NGK2027Sでは「東海地方に縁のあるIT系コミュニティの発展を�
 
 **当日参加される方は別途 [connpass昼の部ページ](https://ngk.connpass.com/event/408358/)「オフライン参加枠」 よりお申し込みが必要です。**
 
-* 申込期限：2026/11/30（月）22:00
+* 申込期限：<del>2026/11/30（月）22:00</del> 2026/12/14（月）22:00
 
 
 ### コミュニティLTを希望する場合
+
+**コミュニティLTは枠いっぱいのため締め切りました。**
 
 1. [コミュニティ参加申込フォーム](https://docs.google.com/forms/d/e/1FAIpQLSdqfO_gdmdAclSouPntGoM6RzIuhqtLavOr05oxzaDgV66B1w/viewform?usp=header)へお申し込み後
 2. [LT発表申込フォーム](https://docs.google.com/forms/d/e/1FAIpQLSc26h0vimSSZ03bjhZ6qKZIs9mCPxPgPXDAibM5pM83Rh2Sbw/viewform?usp=pp_url&entry.871443715=%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3LT&entry.1991551372=%E3%81%AA%E3%81%97)へお申し込みください。

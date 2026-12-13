@@ -1,5 +1,5 @@
 # 🍻 夜の部申し込みはこちら！ → [NGK2027S 夜の部 懇親会](https://ngk.connpass.com/event/408359/) 🍻
-# 📢コミュニティ・LT発表募集期限を延長しました！下記Googleフォームからお申し込みください📢
+# 📢一般LT・コミュニティLTは締め切りました。コミュニティ参加（ロゴ掲載・スライド配信）は下記Googleフォームからお申し込みください📢
 # ⚠️LT発表を希望される方も connpass 「オフライン参加枠」 にお申し込みください⚠️
 
 # 📋 目次
@@ -68,7 +68,7 @@ AIに聞けば大抵のことは分かりますが、「あのコミュニティ
 
 ## 募集状況
 
-コミュニティ参加と一般LTの申し込み締め切りを延長しました！
+一般LTは応募多数のため、コミュニティLTは枠いっぱいのため締め切りました。コミュニティ参加（ロゴ掲載・スライド配信）の申し込み締め切りを延長しました！
 
 <table>
 <tr>
@@ -78,12 +78,12 @@ AIに聞けば大抵のことは分かりますが、「あのコミュニティ
 </tr>
 <tr>
 <td align="center" style="padding: 12px;"><br/>一般LT発表</td>
-<td align="center" style="padding: 12px;"><br/>募集中</td>
-<td align="center" style="padding: 12px;"><br/><del>2026/11/30（月） 22:00</del><br/>2026/12/14（月） 22:00</td>
+<td align="center" style="padding: 12px;"><br/>応募多数のため締め切りました</td>
+<td align="center" style="padding: 12px;"><br/><del>2026/11/30（月） 22:00</del><br/><del>2026/12/14（月） 22:00</del></td>
 </tr>
 <tr>
 <td align="center" style="padding: 12px;"><br/>コミュニティ参加</td>
-<td align="center" style="padding: 12px;"><br/>募集中</td>
+<td align="center" style="padding: 12px;"><br/>募集中<br/>（コミュニティLTは枠いっぱいのため締め切りました）</td>
 <td align="center" style="padding: 12px;"><br/><del>2026/11/30（月） 22:00</del><br/>2026/12/14（月） 22:00</td>
 </tr>
 <tr>
@@ -135,7 +135,7 @@ NGKはIT系コミュニティ合同のイベントですが、LTの内容は必�
 
 ### 申し込み期限
 
-<del>2026/11/30（月）22:00</del> **2026/12/14（月）22:00**
+<del>2026/11/30（月）22:00</del> <del>2026/12/14（月）22:00</del> **応募多数のため締め切りました**
 
 申し込み多数の場合は先着順に採択しますので、申込み期限前でもお断りする可能性があります。ご了承ください。
 
@@ -156,7 +156,9 @@ GOLDスポンサーはスポンサーLTの枠が付くため、一般LTとのバ
 ## コミュニティ参加
 NGK2027Sにはコミュニティ活動を宣伝できる場として「コミュニティ参加」（無料）があります。
 
-「コミュニティ参加」として登録していただくと、コミュニティロゴの掲載・コミュニティLTとして活動をアピールできます。
+「コミュニティ参加」として登録していただくと、コミュニティロゴの掲載・<del>コミュニティLT</del>として活動をアピールできます。
+
+コミュニティLTは枠いっぱいのため締め切りました。ロゴ掲載とスライド配信は引き続き受け付けています。
 
 担当者の当日参加が難しい場合でも構いません。
 
@@ -190,7 +192,7 @@ NGK2027Sのポスター（B3）とチラシ（A4）を、2026年10月中旬〜�
 
 発表順とタイムテーブルは締め切り後に掲載予定です。
 
-一般LTは<del>2026/11/30（月）22:00</del> 2026/12/14（月）22:00まで募集中！
+一般LTは<del>2026/11/30（月）22:00</del> <del>2026/12/14（月）22:00</del> 応募多数のため締め切りました。
 
 🔰: NGK初登壇
 
@@ -315,74 +317,106 @@ NGK2027Sのポスター（B3）とチラシ（A4）を、2026年10月中旬〜�
 <td align="center" style="padding: 12px;"><br/></td>
 <td align="center" style="padding: 12px;"><br/>子育てしながらゲーム開発している話</td>
 </tr>
+<tr>
+<td align="center" style="padding: 12px;"><br/>西口昌利🔰</td>
+<td align="center" style="padding: 12px;"><br/>piyopiyo.ex</td>
+<td align="center" style="padding: 12px;"><br/>piyopiyo.ex</td>
+</tr>
+<tr>
+<td align="center" style="padding: 12px;"><br/>とくしげ🔰</td>
+<td align="center" style="padding: 12px;"><br/></td>
+<td align="center" style="padding: 12px;"><br/>返さなくていい、と言われた話</td>
+</tr>
+<tr>
+<td align="center" style="padding: 12px;"><br/>iida_3</td>
+<td align="center" style="padding: 12px;"><br/>生成原論</td>
+<td align="center" style="padding: 12px;"><br/>AIにゲームマスターを任せて、みんなでTRPGを遊ぼう！</td>
+</tr>
+<tr>
+<td align="center" style="padding: 12px;"><br/>中山 龍🔰</td>
+<td align="center" style="padding: 12px;"><br/>プロダクトマネジメントNagoya</td>
+<td align="center" style="padding: 12px;"><br/>プロダクトマネジメントNagoya、はじめます</td>
+</tr>
 </table>
 
 # 🏆️ 企業スポンサー・パトロン（申し込み順）
 ## 会場提供スポンサー
-<table>
+<table style="border: none; border-collapse: collapse;">
 <tr>
-<td align="center" style="padding: 12px;"><img width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/sponsor/ctc.png"/><br/><a href="https://www.ctc-g.co.jp/">伊藤忠テクノソリューションズ株式会社</a></td>
+<td align="center" style="padding: 12px; border: none;"><img style="background: #ffffff;" width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/sponsor/ctc.png"/><br/><a href="https://www.ctc-g.co.jp/">伊藤忠テクノソリューションズ株式会社</a></td>
 </tr>
 </table>
 
 ## GOLDスポンサー
-<table>
+<table style="border: none; border-collapse: collapse;">
 <tr>
-<td align="center" style="padding: 12px;"><img width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/sponsor/kxc.png"/><br/><a href="https://kxc.inc">合同会社コトイコンサルタンシー</a></td>
-<td align="center" style="padding: 12px;"><img width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/sponsor/denkiyagi.png"/><br/><a href="https://www.yagisan.app/">デンキヤギ株式会社</a></td>
-<td align="center" style="padding: 12px;"><img width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/sponsor/kci.png"/><br/><a href="https://www.kurusugawa.jp/">有限会社来栖川電算</a></td>
+<td align="center" style="padding: 12px; border: none;"><img style="background: #ffffff;" width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/sponsor/kxc.png"/><br/><a href="https://kxc.inc">合同会社コトイコンサルタンシー</a></td>
+<td align="center" style="padding: 12px; border: none;"><img style="background: #ffffff;" width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/sponsor/denkiyagi.png"/><br/><a href="https://www.yagisan.app/">デンキヤギ株式会社</a></td>
+<td align="center" style="padding: 12px; border: none;"><img style="background: #ffffff;" width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/sponsor/kci.png"/><br/><a href="https://www.kurusugawa.jp/">有限会社来栖川電算</a></td>
 </tr>
 <tr>
-<td align="center" style="padding: 12px;"><img width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/sponsor/classmethod.png"/><br/><a href="https://classmethod.jp/">クラスメソッド株式会社</a></td>
-<td align="center" style="padding: 12px;"><img width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/><a href="https://www.iij.ad.jp/">株式会社インターネットイニシアティブ</a></td>
-<td align="center" style="padding: 12px;"><img width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/sponsor/smarthr.png"/><br/><a href="https://recruit.smarthr.co.jp/engineer/">株式会社SmartHR</a></td>
+<td align="center" style="padding: 12px; border: none;"><img style="background: #ffffff;" width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/sponsor/classmethod.png"/><br/><a href="https://classmethod.jp/">クラスメソッド株式会社</a></td>
+<td align="center" style="padding: 12px; border: none;"><img style="background: #ffffff;" width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/sponsor/iig.png"/><br/><a href="https://www.iij.ad.jp/">株式会社インターネットイニシアティブ</a></td>
+<td align="center" style="padding: 12px; border: none;"><img style="background: #ffffff;" width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/sponsor/smarthr.png"/><br/><a href="https://recruit.smarthr.co.jp/engineer/">株式会社SmartHR</a></td>
 </tr>
 </table>
 
 ## SILVERスポンサー
-<table>
+<table style="border: none; border-collapse: collapse;">
 <tr>
-<td align="center" style="padding: 12px;"><img width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/sponsor/ospn.png"/><br/><a href="https://ospn.jp/">OSPN<br/>(Open Source People Network)</a></td>
-<td align="center" style="padding: 12px;"><img width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/>準備中</td>
-<td align="center" style="padding: 12px;"><img width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/>準備中</td>
+<td align="center" style="padding: 12px; border: none;"><img style="background: #ffffff;" width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/sponsor/ospn.png"/><br/><a href="https://ospn.jp/">OSPN<br/>(Open Source People Network)</a></td>
+<td align="center" style="padding: 12px; border: none;"><img style="background: #ffffff;" width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/sponsor/kddi_agile_development_center.png"/><br/><a href="https://kddi-agile.com/">KDDIアジャイル開発センター株式会社</a></td>
+<td align="center" style="padding: 12px; border: none;"><img style="background: #ffffff;" width="200px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/>準備中</td>
 </tr>
 </table>
 
 ## パトロン
-<table>
+<table style="border: none; border-collapse: collapse;">
 <tr>
-<td align="center" style="padding: 12px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/patron/fresh_salmon256.png"/><br/><a href="https://connpass.com/user/fresh_salmon256/">fresh_salmon256</a></td>
-<td align="center" style="padding: 12px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/patron/masaru_kachi.png"/><br/><a href="https://connpass.com/user/MasaruKachi/">KACHI</a></td>
-<td align="center" style="padding: 12px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/patron/skoba.png"/><br/><a href="https://connpass.com/user/skoba/">Shinji KOBAYASHI</a></td>
-<td align="center" style="padding: 12px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/patron/dominion525.png"/><br/><a href="https://connpass.com/user/Dominion525/">Dominion525</a></td>
+<td align="center" style="padding: 12px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/patron/fresh_salmon256.png"/><br/><a href="https://connpass.com/user/fresh_salmon256/">fresh_salmon256</a></td>
+<td align="center" style="padding: 12px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/patron/masaru_kachi.png"/><br/><a href="https://connpass.com/user/MasaruKachi/">KACHI</a></td>
+<td align="center" style="padding: 12px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/patron/skoba.png"/><br/><a href="https://connpass.com/user/skoba/">Shinji KOBAYASHI</a></td>
+<td align="center" style="padding: 12px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/patron/dominion525.png"/><br/><a href="https://connpass.com/user/Dominion525/">Dominion525</a></td>
+</tr>
+<tr>
+<td align="center" style="padding: 12px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/patron/delanagoya.png"/><br/><a href="https://delanagoya.dev/">デラなごや.dev</a></td>
+<td align="center" style="padding: 12px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/>準備中</td>
+<td align="center" style="padding: 12px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/>準備中</td>
+<td align="center" style="padding: 12px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/>準備中</td>
 </tr>
 </table>
 
 # 🧑‍🤝‍🧑 コミュニティ参加（申し込み順）
-<table>
+<table style="border: none; border-collapse: collapse;">
 <tr>
-<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/oreno.png"/><br/><a href="https://ore-no-benkyoukai.connpass.com/">俺の勉強会</a></td>
-<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/keyboard-meetup-nagoya.png"/><br/><a href="https://keyboard-meetup-nagoya.connpass.com/">Keyboard Meetup Nagoya</a></td>
-<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/toukai_meddx.png"/><br/><a href="https://toukai-meddx.connpass.com/">東海医療DX研究会</a></td>
-<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/oscnagoya.png"/><br/><a href="https://www.ospn.jp/">OSC名古屋地元企画有志</a></td>
+<td align="center" style="padding: 9px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/oreno.png"/><br/><a href="https://ore-no-benkyoukai.connpass.com/">俺の勉強会</a></td>
+<td align="center" style="padding: 9px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/keyboard-meetup-nagoya.png"/><br/><a href="https://keyboard-meetup-nagoya.connpass.com/">Keyboard Meetup Nagoya</a></td>
+<td align="center" style="padding: 9px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/toukai_meddx.png"/><br/><a href="https://toukai-meddx.connpass.com/">東海医療DX研究会</a></td>
+<td align="center" style="padding: 9px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/oscnagoya.png"/><br/><a href="https://www.ospn.jp/">OSC名古屋地元企画有志</a></td>
 </tr>
 <tr>
-<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/ml-nagoya.png"/><br/><a href="https://machine-learning.connpass.com/">機械学習名古屋研究会</a></td>
-<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/gengen.png"/><br/><a href="https://gengen.connpass.com/">生成原論</a></td>
-<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/shachi_py.png"/><br/><a href="https://shachi-py.connpass.com/">鯱.py</a></td>
-<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/nagoyaagile.png"/><br/><a href="https://nagoyaagile.connpass.com/">名古屋アジャイル勉強会</a></td>
+<td align="center" style="padding: 9px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/ml-nagoya.png"/><br/><a href="https://machine-learning.connpass.com/">機械学習名古屋研究会</a></td>
+<td align="center" style="padding: 9px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/gengen.png"/><br/><a href="https://gengen.connpass.com/">生成原論</a></td>
+<td align="center" style="padding: 9px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/shachi_py.png"/><br/><a href="https://shachi-py.connpass.com/">鯱.py</a></td>
+<td align="center" style="padding: 9px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/nagoyaagile.png"/><br/><a href="https://nagoyaagile.connpass.com/">名古屋アジャイル勉強会</a></td>
 </tr>
 <tr>
-<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/><a href="https://kinto-technologies.connpass.com/event/408346/">製造業でも生成AI活用したい！<br/>名古屋LLM MeetUp</a></td>
-<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/jawsug-nagoya.png"/><br/><a href="https://jawsug-nagoya.connpass.com/">JAWS-UG 名古屋</a></td>
-<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/coderdojo.png"/><br/><a href="https://coderdojo.jp">CoderDojo</a></td>
-<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/><a href="https://jbuginfo.backlog.com/">JBUG名古屋</a></td>
+<td align="center" style="padding: 9px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/nagoya_llm_meetup.png"/><br/><a href="https://kinto-technologies.connpass.com/event/408346/">製造業でも生成AI活用したい！<br/>名古屋LLM MeetUp</a></td>
+<td align="center" style="padding: 9px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/jawsug-nagoya.png"/><br/><a href="https://jawsug-nagoya.connpass.com/">JAWS-UG 名古屋</a></td>
+<td align="center" style="padding: 9px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/coderdojo.png"/><br/><a href="https://coderdojo.jp">CoderDojo</a></td>
+<td align="center" style="padding: 9px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/jbug_nagoya.png"/><br/><a href="https://jbuginfo.backlog.com/">JBUG名古屋</a></td>
 </tr>
 <tr>
-<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/chunog.png"/><br/><a href="https://chunog.connpass.com/">Chubu Network Operators' Group</a></td>
-<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/scrum_fest_nagoya.png"/><br/><a href="https://www.scrumowari.org/">スクラムフェス名古屋</a></td>
-<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/nagoyavim.png"/><br/><a href="https://nagoyavim.connpass.com/">Nagoya.vim</a></td>
-<td align="center" style="padding: 9px;"><img width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/>準備中</td>
+<td align="center" style="padding: 9px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/chunog.png"/><br/><a href="https://chunog.connpass.com/">Chubu Network Operators' Group</a></td>
+<td align="center" style="padding: 9px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/scrum_fest_nagoya.png"/><br/><a href="https://www.scrumowari.org/">スクラムフェス名古屋</a></td>
+<td align="center" style="padding: 9px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/community/nagoyavim.png"/><br/><a href="https://nagoyavim.connpass.com/">Nagoya.vim</a></td>
+<td align="center" style="padding: 9px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/><a href="https://75az.connpass.com/">なごあず（JAZUG 名古屋支部）</a></td>
+</tr>
+<tr>
+<td align="center" style="padding: 9px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/><a href="https://product-management-nagoya.connpass.com/">プロダクトマネジメントNagoya</a></td>
+<td align="center" style="padding: 9px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/>準備中</td>
+<td align="center" style="padding: 9px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/>準備中</td>
+<td align="center" style="padding: 9px; border: none;"><img style="background: #ffffff;" width="150px" src="https://nagoya-godo-konshinkai.github.io/ngk2027s/img/other/empty.png"/><br/>準備中</td>
 </tr>
 </table>
 
